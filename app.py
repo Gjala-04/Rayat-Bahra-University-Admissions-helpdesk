@@ -7,7 +7,7 @@ from engine import answer
 BASE=Path(__file__).resolve().parent
 app=Flask(__name__,static_folder=None)
 app.config.update(MAX_CONTENT_LENGTH=2_000_000,SESSION_COOKIE_HTTPONLY=True,SESSION_COOKIE_SAMESITE="Lax",SESSION_COOKIE_SECURE=os.environ.get("HTTPS")=="1")
-DB=Path(os.environ.get("KRIYA_DB",BASE/"kriya.sqlite3"))
+DB = Path(os.environ.get("KRIYA_DB", "/tmp/kriya.sqlite3" if os.name == "posix" else BASE/"kriya.sqlite3"))
 def connect():
     db=sqlite3.connect(DB,timeout=5)
     db.row_factory=sqlite3.Row
