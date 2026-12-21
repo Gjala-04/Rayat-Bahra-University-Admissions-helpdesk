@@ -1,0 +1,15 @@
+test_csrf (test_app.Tests.test_csrf) ... ok
+test_exact_variants (test_app.Tests.test_exact_variants) ... ok
+test_language_context (test_app.Tests.test_language_context) ... ok
+test_page_and_assets (test_app.Tests.test_page_and_assets) ... /workspace/scratch/f024a7a637f3/Kriya_RBU_Flask/test_app.py:16: ResourceWarning: unclosed file <_io.BufferedReader name='/workspace/scratch/f024a7a637f3/Kriya_RBU_Flask/web/engine.js'>
+  self.assertEqual(self.c.get("/engine.js").status_code,200)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_persistence_and_isolation (test_app.Tests.test_persistence_and_isolation) ... ok
+test_staff_chat (test_app.Tests.test_staff_chat) ... ok
+test_unknown_compare (test_app.Tests.test_unknown_compare) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.171s
+
+OK
